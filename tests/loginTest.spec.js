@@ -23,6 +23,10 @@ test.describe('Login Module', () => {
             loginTestData.validUser.password
         );
 
+        //verify logout link presence
+        const logoutlink = await page.locator("//a[normalize-space()='Log out']");
+        await expect(logoutlink).toBeVisible();
+
     });
 
     test('Verify Login with Invalid Credentials', async ({ page }) => {
@@ -75,5 +79,7 @@ test.describe('Login Module', () => {
         );
 
     });
+    
 
 });
+ 
