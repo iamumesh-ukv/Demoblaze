@@ -4,7 +4,7 @@ class HomePage {
 
         this.page = page;
 
-        // Categories
+        // Categories // Locators
         this.phoneCategory = page.locator("//a[text()='Phones']");
         this.laptopCategory = page.locator("//a[text()='Laptops']");
         this.monitorCategory = page.locator("//a[text()='Monitors']");

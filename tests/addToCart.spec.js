@@ -20,7 +20,7 @@ test.describe('Add To Cart Module', () => {
 
         // Login
         await loginPage.openLoginModal();
-        await loginPage.login('testuser', 'test123');
+        await loginPage.loginTest('Adam', 'Adam123');
 
         // Select Product
         await homePage.selectPhonesCategory();
