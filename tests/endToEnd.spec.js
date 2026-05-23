@@ -22,7 +22,7 @@ test.describe('End To End Flow', () => {
 
         // Login
         await loginPage.openLoginModal();
-        await loginPage.login('testuser', 'test123');
+        await loginPage.loginTest('Adam', 'Adam123');
 
         // Product Selection
         await homePage.selectPhonesCategory();
