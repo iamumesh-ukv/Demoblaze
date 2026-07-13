@@ -17,6 +17,7 @@ class HomePage {
         this.homeLink = page.locator("//a[text()='Home ']");
     }
 
+    //Select product from phone category
     async selectPhonesCategory() {
         await this.phoneCategory.click();
     }
